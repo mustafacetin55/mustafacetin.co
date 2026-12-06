@@ -81,7 +81,7 @@
     .side{display:contents}
     .top{order:0;padding:calc(10px + env(safe-area-inset-top)) var(--pad) 10px}
     .hero{order:1;flex:1 1 auto;min-height:0}
-    .hero img{object-fit:cover;object-position:50% 30%}
+    .hero img{object-fit:contain;object-position:50% 50%}  /* kırpma yok: kare alana tam sığar, kenarlar zemin renginde */
     .bottom{order:2;padding:clamp(14px,2.4svh,24px) var(--pad) calc(env(safe-area-inset-bottom) + 44px)}  /* iPhone Safari alt çubuğu altında kalmasın */
     h1{font-size:clamp(40px,min(13vw,7.2svh),64px)}
     .sub{margin-top:clamp(10px,1.6svh,18px);padding-top:clamp(10px,1.4svh,14px)}
