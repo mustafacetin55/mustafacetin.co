@@ -79,11 +79,12 @@
     body{overflow:hidden}
     .cover{display:flex;flex-direction:column;height:100vh;height:100svh}
     .side{display:contents}
-    .top{order:0;padding:calc(10px + env(safe-area-inset-top)) var(--pad) 10px}
+    .top{order:0;padding:calc(8px + env(safe-area-inset-top)) var(--pad) 8px}
     .hero{order:1;flex:1 1 auto;min-height:0}
     .hero img{object-fit:contain;object-position:50% 50%}  /* kırpma yok: kare alana tam sığar, kenarlar zemin renginde */
-    .bottom{order:2;padding:clamp(14px,2.4svh,24px) var(--pad) calc(env(safe-area-inset-bottom) + 44px)}  /* iPhone Safari alt çubuğu altında kalmasın */
-    h1{font-size:clamp(40px,min(13vw,7.2svh),64px)}
+    .bottom{order:2;padding:clamp(14px,2.4svh,24px) var(--pad) calc(env(safe-area-inset-bottom) + 40px)}  /* iPhone Safari'nin yüzen alt çubuğunun hemen üstünde biter */
+    h1{font-size:clamp(34px,min(12.5vw,6.6svh),60px);white-space:nowrap}
+    h1 br{display:none}                       /* mobilde isim tek satır → fotoğrafa daha çok yer */
     .sub{margin-top:clamp(10px,1.6svh,18px);padding-top:clamp(10px,1.4svh,14px)}
   }
   /* Çok kısa ekranlarda (yatay telefon vb.) normal kaydırmaya dön */
@@ -105,7 +106,7 @@
         </nav>
       </div>
       <div class="bottom">
-        <h1 class="fade d1">Mustafa<br>Çetin</h1>
+        <h1 class="fade d1">Mustafa <br>Çetin</h1>
         <div class="sub fade d2">
           <span class="mono">Fashion &amp; Advertising<br>Photographer</span>
           <a class="enter" href="works/">View work <i></i></a>
