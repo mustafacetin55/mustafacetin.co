@@ -129,11 +129,13 @@
     ["images/slide/03.webp","All Magazine"],
     ["images/slide/11.webp","All Magazine"],  // haki, sokak
     ["images/slide/08.webp","XOXO"],          // market çantası
-    ["images/slide/02.webp",""],
+    ["images/slide/02.webp","","yatay"],      // çöl — yatay, mobilde gösterilmez
     ["images/slide/09.webp","Alina"],
   ];
   const DUR=4500, hero=document.querySelector('.hero'),
         cnt=document.getElementById('scount');
+    // Mobilde yatay kareler atlanır (kırpmadan telefona çok küçük sığıyorlar)
+    if(matchMedia('(max-width:760px)').matches) for(let i=SLIDES.length-1;i>=0;i--) if(SLIDES[i][2]==='yatay') SLIDES.splice(i,1);
     const imgs=SLIDES.map(([src,k],i)=>{const im=new Image();im.src=src;im.alt=(k||'Mustafa Çetin')+' — photograph by Mustafa Çetin';
     im.decoding='async';hero.insertBefore(im,cnt);return im});
   let cur=-1,timer;
