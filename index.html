@@ -79,13 +79,11 @@
     body{overflow:hidden}
     .cover{display:flex;flex-direction:column;height:100vh;height:100svh}
     .side{display:contents}
-    /* Menü fotoğrafın üstünde (sayaç gibi) → fotoğrafa ekstra yer */
-    .top{position:absolute;top:0;left:0;right:0;z-index:3;padding:calc(12px + env(safe-area-inset-top)) var(--pad) 0;color:#fff;mix-blend-mode:difference}
-    .top nav a::after{background:#fff}
-    .cover{position:relative}
+    /* Menü fotoğrafın hemen üstünde, kendi ince satırında */
+    .top{order:0;padding:calc(10px + env(safe-area-inset-top)) var(--pad) 8px}
     .hero{order:1;flex:1 1 auto;min-height:0}
-    .hero img{object-fit:contain;object-position:100% 100%}  /* kırpma yok; sağa ve isme yaslı, boşluk kalırsa menünün altında kalır */
-    .bottom{order:2;padding:clamp(10px,1.6svh,18px) var(--pad) calc(env(safe-area-inset-bottom) + 40px)}  /* iPhone Safari'nin yüzen alt çubuğunun hemen üstünde biter */
+    .hero img{object-fit:contain;object-position:100% 100%}  /* kırpma yok; sağa ve isme yaslı */
+    .bottom{order:2;padding:clamp(10px,1.6svh,18px) var(--pad) max(18px,env(safe-area-inset-bottom))}  /* alttaki boşluk fotoğrafa verildi */
     h1{font-size:clamp(40px,min(13vw,7.2svh),64px)}   /* isim iki satır (masaüstündeki gibi) */
     .sub{margin-top:clamp(10px,1.6svh,18px);padding-top:clamp(10px,1.4svh,14px)}
   }
