@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mustafa Çetin | Fashion & Advertising Photographer, İstanbul</title>
 <meta name="description" content="Mustafa Çetin is a fashion and advertising photographer based in Bodrum and working in İstanbul. Campaigns, key visuals and editorials for Turkish Airlines, Vakko, Nike, Bosch and Vogue. Moda ve reklam fotoğrafçısı.">
 <!-- Paylaşım önizlemesi -->
@@ -73,13 +73,24 @@
   .d1{animation-delay:.25s}.d2{animation-delay:.45s}
   @keyframes up{to{opacity:1;transform:none}}
 
+  /* Mobil: menü + fotoğraf + isim + "View work" ilk ekrana sığar (her telefon boyunda).
+     svh = tarayıcı çubukları açıkken görünen yükseklik; fotoğraf kalan alanı doldurur. */
   @media (max-width:760px){
-    body{overflow:auto}
-    .cover{grid-template-columns:1fr;height:auto}
+    body{overflow:hidden}
+    .cover{display:flex;flex-direction:column;height:100vh;height:100svh}
     .side{display:contents}
-    .top{padding:18px var(--pad);order:0}
-    .hero{order:1;aspect-ratio:var(--ar)}
-    .bottom{order:2;padding:28px var(--pad) var(--pad)}
+    .top{order:0;padding:calc(10px + env(safe-area-inset-top)) var(--pad) 10px}
+    .hero{order:1;flex:1 1 auto;min-height:0}
+    .hero img{object-fit:cover;object-position:50% 30%}
+    .bottom{order:2;padding:clamp(14px,2.4svh,24px) var(--pad) calc(env(safe-area-inset-bottom) + 44px)}  /* iPhone Safari alt çubuğu altında kalmasın */
+    h1{font-size:clamp(40px,min(13vw,7.2svh),64px)}
+    .sub{margin-top:clamp(10px,1.6svh,18px);padding-top:clamp(10px,1.4svh,14px)}
+  }
+  /* Çok kısa ekranlarda (yatay telefon vb.) normal kaydırmaya dön */
+  @media (max-width:760px) and (max-height:520px){
+    body{overflow:auto}
+    .cover{height:auto}
+    .hero{flex:none;height:70vh}
   }
 </style>
 </head>
