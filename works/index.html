@@ -47,7 +47,7 @@
   header.scrolled{border-bottom-color:var(--rule);padding-top:14px;padding-bottom:13px}
   header.hidden{transform:translateY(-100%)}
   .brand{justify-self:start;display:flex;align-items:baseline;gap:12px}
-  .brand b{font-weight:500;font-size:19px;letter-spacing:-.025em;line-height:1}
+  .brand b{font-weight:500;font-size:24px;letter-spacing:-.045em;line-height:1;white-space:nowrap}
   .brand i{font-style:normal;width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block;transform:translateY(-2px)}
   .role{justify-self:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
   .role em{font-style:normal;color:var(--mute-2);margin:0 10px}
@@ -85,6 +85,7 @@
   .lb .x{position:absolute;top:18px;right:var(--pad);width:auto;bottom:auto;font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--mute)}
 
   @media (max-width:760px){
+    .brand b{font-size:21px}
     .row{flex-direction:column}
     nav .hide-m,.role{display:none}
     header{grid-template-columns:1fr auto}

@@ -20,7 +20,7 @@ header.scrolled{border-bottom-color:var(--rule);padding-top:14px;padding-bottom:
 header.hidden{transform:translateY(-100%)}
 .brand{justify-self:start;display:flex;align-items:baseline;gap:12px}
 /* Açılıştaki büyük başlığın küçük hali: tek satır, sıkı harf aralığı */
-.brand b{font-weight:500;font-size:21px;letter-spacing:-.045em;line-height:1;display:block;white-space:nowrap}
+.brand b{font-weight:500;font-size:24px;letter-spacing:-.045em;line-height:1;display:block;white-space:nowrap}
 .role{justify-self:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
 .role em{font-style:normal;color:var(--mute-2);margin:0 10px}
 nav{justify-self:end;display:flex;gap:26px}
@@ -31,4 +31,4 @@ nav a:hover,nav a.on{color:var(--ink)}
 nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 
 footer{display:flex;justify-content:space-between;padding:18px var(--pad);color:var(--mute-2);border-top:1px solid var(--rule)}
-@media (max-width:760px){ .role{display:none} header{grid-template-columns:1fr auto} nav{gap:18px} }
+@media (max-width:760px){ .brand b{font-size:21px} .role{display:none} header{grid-template-columns:1fr auto} nav{gap:18px} }
