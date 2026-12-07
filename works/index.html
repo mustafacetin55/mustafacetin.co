@@ -97,7 +97,8 @@
   .lb .bar b{color:var(--accent);font-weight:400}
   .lb button{position:absolute;top:0;bottom:0;width:40%;background:none;border:0;cursor:pointer}
   .lb .prev{left:0;cursor:w-resize}.lb .next{right:0;cursor:e-resize}
-  .lb .x{position:absolute;top:18px;right:var(--pad);width:auto;bottom:auto;font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:var(--mute)}
+  .lb .x{position:absolute;top:10px;right:calc(var(--pad) - 12px);width:48px;height:48px;bottom:auto;display:flex;align-items:center;justify-content:center;color:var(--ink);cursor:pointer;transition:color .25s}
+  .lb .x:hover{color:var(--accent)}
 
   @media (max-width:760px){
     .brand b{font-size:21px}
@@ -156,7 +157,7 @@
   <img alt="">
   <button class="prev" aria-label="Previous"></button>
   <button class="next" aria-label="Next"></button>
-  <button class="x mono" aria-label="Close">✕</button>
+  <button class="x" aria-label="Close"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
   <div class="bar mono"><span id="lbcap"></span><span id="lbno"></span></div>
 </div>
 

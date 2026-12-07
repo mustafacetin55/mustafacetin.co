@@ -81,7 +81,7 @@
   .hero .tag2{display:none}   /* slayt sayacı (01 / 07) gizli */
   /* Görselin tamamı Work'e link; durdur/oynat düğmesi linkin üstünde, sağ altta */
   .hero-link{position:absolute;inset:0;z-index:1}
-  .pp{position:absolute;right:18px;bottom:14px;z-index:3;background:none;border:0;cursor:pointer;padding:6px 0;
+  .pp{position:absolute;right:18px;bottom:16px;z-index:3;background:none;border:0;cursor:pointer;padding:4px;display:flex;line-height:0;
     font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#fff;mix-blend-mode:difference}
   .pp::before{content:"";position:absolute;inset:-12px -14px}
 
@@ -135,7 +135,7 @@
     <div class="hero">
       <a class="hero-link" href="works/" aria-label="View work"></a>
       <span class="tag2 mono" id="scount"></span>
-      <button class="pp" type="button" id="pp" aria-label="Pause slideshow">Pause</button>
+      <button class="pp" type="button" id="pp" aria-label="Pause slideshow"></button>
     </div>
   </main>
 <script>
@@ -161,7 +161,8 @@
   const STILL=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let cur=-1,timer,paused=STILL;
   const pp=document.getElementById('pp');
-  const setPP=()=>{pp.textContent=paused?'Play':'Pause';pp.setAttribute('aria-label',(paused?'Play':'Pause')+' slideshow')};
+  const PI={pause:'<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="3" y="2" width="3.2" height="12" fill="currentColor"/><rect x="9.8" y="2" width="3.2" height="12" fill="currentColor"/></svg>',play:'<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg>'};
+  const setPP=()=>{pp.innerHTML=paused?PI.play:PI.pause;pp.setAttribute('aria-label',(paused?'Play':'Pause')+' slideshow')};
   setPP();
   pp.onclick=()=>{paused=!paused;setPP();clearTimeout(timer);if(!paused){load((cur+1)%SLIDES.length);timer=setTimeout(()=>show(cur+1),DUR)}};
   function show(n){
