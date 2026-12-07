@@ -81,10 +81,8 @@
 
   /* Bilgi — kısa */
   footer{display:flex;justify-content:space-between;gap:16px;padding:18px var(--pad);color:var(--mute);border-top:1px solid var(--rule)}
-  /* Galerinin sonu: iletişim çağrısı */
-  .cta{margin:clamp(48px,7vw,96px) var(--pad) clamp(48px,7vw,96px);padding-top:18px;border-top:1px solid var(--ink);display:flex;flex-direction:column;gap:28px}
-  .cta .num{color:var(--accent);font-family:var(--mono);font-size:12px;letter-spacing:.16em}
-  .cta h2{font-weight:500;font-size:clamp(40px,6.4vw,112px);line-height:.92;letter-spacing:-.045em;max-width:12ch}
+  /* Galerinin sonu: küçük iletişim linki */
+  .cta{display:flex;justify-content:flex-end;padding:clamp(28px,4vw,56px) var(--pad)}
   .cta a{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
   .cta a i{display:inline-block;width:42px;height:1px;background:currentColor;transition:width .4s cubic-bezier(.2,.7,.2,1)}
   .cta a:hover i{width:72px}
@@ -143,11 +141,7 @@
     <button type="button" data-f="fashion" aria-pressed="false">Fashion</button>
   </div>
   <div class="gallery" id="gallery"></div>
-  <section class="cta">
-    <span class="num">03 — Contact</span>
-    <h2>Have a brief? Let’s talk.</h2>
-    <a href="../contact/">Get in touch <i></i></a>
-  </section>
+  <div class="cta"><a href="../contact/">Contact <i></i></a></div>
 
 </main>
 
