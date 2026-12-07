@@ -37,7 +37,7 @@
   body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
   [hidden]{display:none !important}
-  .mono{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
 
   /* Üst bar — tek satır, çok az metin */
   /* Header — üç sütun: isim · tanım · menü. İnce çizgi, kaydırınca gizlenir, yukarı kaydırınca geri gelir */
@@ -49,11 +49,11 @@
   .brand{justify-self:start;display:flex;align-items:baseline;gap:12px}
   .brand b{font-weight:500;font-size:24px;letter-spacing:-.045em;line-height:1;white-space:nowrap}
   .brand i{font-style:normal;width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block;transform:translateY(-2px)}
-  .role{justify-self:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+  .role{justify-self:center;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
   .role em{font-style:normal;color:var(--mute-2);margin:0 10px}
   nav{justify-self:end;display:flex;gap:26px}
-  nav a{position:relative;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding-bottom:3px}
-  nav a sup{font-size:8.5px;letter-spacing:.05em;color:var(--accent);margin-left:3px;vertical-align:super}
+  nav a{position:relative;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding-bottom:3px}
+  nav a sup{font-size:9.5px;letter-spacing:.05em;color:var(--accent);margin-left:3px;vertical-align:super}
   nav a::after{content:"";position:absolute;left:0;right:.2em;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
   nav a:hover,nav a.on{color:var(--ink)}
   nav a:hover::after,nav a.on::after{transform:scaleX(1)}
@@ -62,27 +62,42 @@
   /* Galeri: her satır tam genişlik (iki kenar hizalı), tüm boşluklar eşit (--gap) */
   .gallery{padding:calc(var(--hdr) + var(--gap)) var(--pad) var(--pad);display:flex;flex-direction:column;gap:var(--gap)}
   .row{display:flex;gap:var(--gap);width:100%}
+  /* Filtre: Tümü · Moda · Reklam */
+  .filt{display:flex;gap:26px;padding:calc(var(--hdr) + 18px) var(--pad) 0}
+  .filt button{position:relative;background:none;border:0;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding:0 0 3px}
+  .filt button::before{content:"";position:absolute;inset:-14px -9px}
+  .filt button::after{content:"";position:absolute;left:0;right:.2em;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .filt button:hover,.filt button[aria-pressed="true"]{color:var(--ink)}
+  .filt button:hover::after,.filt button[aria-pressed="true"]::after{transform:scaleX(1)}
+  .filt + .gallery{padding-top:18px}
   .row.last{justify-content:center}
   .item{position:relative;flex:none;cursor:zoom-in;overflow:hidden;background:var(--paper-2);margin:0}
   .item img{display:block;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.015);transition:opacity 1s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
   .item.in img{opacity:1;transform:none}
   .item .cap{position:absolute;left:12px;bottom:10px;color:#fff;opacity:0;transition:opacity .3s;text-shadow:0 1px 8px rgba(0,0,0,.35)}
   .item:hover .cap{opacity:1}
-  .item .no{position:absolute;right:12px;top:10px;font-family:var(--mono);font-size:11px;color:#fff;opacity:0;transition:opacity .3s;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+  .item .no{position:absolute;right:12px;top:10px;font-family:var(--mono);font-size:12px;color:#fff;opacity:0;transition:opacity .3s;text-shadow:0 1px 8px rgba(0,0,0,.35)}
   .item:hover .no{opacity:1}
 
   /* Bilgi — kısa */
-  footer{display:flex;justify-content:space-between;padding:18px var(--pad);color:var(--mute-2);border-top:1px solid var(--rule)}
+  footer{display:flex;justify-content:space-between;gap:16px;padding:18px var(--pad);color:var(--mute);border-top:1px solid var(--rule)}
+  /* Galerinin sonu: iletişim çağrısı */
+  .cta{margin:clamp(48px,7vw,96px) var(--pad) clamp(48px,7vw,96px);padding-top:18px;border-top:1px solid var(--ink);display:flex;flex-direction:column;gap:28px}
+  .cta .num{color:var(--accent);font-family:var(--mono);font-size:12px;letter-spacing:.16em}
+  .cta h2{font-weight:500;font-size:clamp(40px,6.4vw,112px);line-height:.92;letter-spacing:-.045em;max-width:12ch}
+  .cta a{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+  .cta a i{display:inline-block;width:42px;height:1px;background:currentColor;transition:width .4s cubic-bezier(.2,.7,.2,1)}
+  .cta a:hover i{width:72px}
 
   /* Lightbox */
-  .lb{position:fixed;inset:0;z-index:50;background:rgba(243,241,236,.98);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
-  .lb.on{opacity:1;pointer-events:auto}
+  .lb{position:fixed;inset:0;z-index:50;background:rgba(243,241,236,.98);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+  .lb.on{opacity:1;pointer-events:auto;visibility:visible;transition:opacity .3s}
   .lb img{max-width:calc(100vw - 2*var(--pad));max-height:calc(100vh - 120px);object-fit:contain;box-shadow:0 20px 60px rgba(20,20,20,.12)}
   .lb .bar{position:absolute;left:var(--pad);right:var(--pad);bottom:18px;display:flex;justify-content:space-between;color:var(--mute)}
   .lb .bar b{color:var(--accent);font-weight:400}
   .lb button{position:absolute;top:0;bottom:0;width:40%;background:none;border:0;cursor:pointer}
   .lb .prev{left:0;cursor:w-resize}.lb .next{right:0;cursor:e-resize}
-  .lb .x{position:absolute;top:18px;right:var(--pad);width:auto;bottom:auto;font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--mute)}
+  .lb .x{position:absolute;top:18px;right:var(--pad);width:auto;bottom:auto;font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:var(--mute)}
 
   @media (max-width:760px){
     .brand b{font-size:21px}
@@ -90,30 +105,54 @@
     nav .hide-m,.role{display:none}
     header{grid-template-columns:1fr auto}
   }
+
+  /* Erişilebilirlik: klavye odağı, içeriğe atla, telefonda geniş dokunma alanı, hareketi azalt */
+  :focus-visible{outline:1px solid var(--accent);outline-offset:3px}
+  .skip{position:absolute;left:var(--pad);top:-80px;z-index:100;background:var(--ink);color:var(--paper);padding:12px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+  .skip:focus{top:12px}
+  nav a::before{content:"";position:absolute;inset:-15px -9px}
+  footer .soc{display:flex;gap:22px}
+  footer{flex-wrap:wrap;row-gap:10px} footer>span{white-space:nowrap}
+  footer a{color:var(--mute);transition:color .25s}
+  footer a:hover{color:var(--ink)}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+    .item:focus-visible{outline-offset:2px}
+  .item:focus-visible .cap,.item:focus-visible .no{opacity:1}
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 <h1 class="sr-only">Fashion &amp; advertising photography by Mustafa Çetin</h1>
 
 <header id="hdr">
   <a href="../" class="brand" aria-label="Mustafa Çetin, home"><b>Mustafa Çetin</b></a>
   <span class="role">Fashion &amp; Advertising</span>
   <nav>
-    <a href="./" class="on hide-m">Work<sup id="cnt"></sup></a>
+    <a href="./" class="on hide-m">Work</a>
     <a href="../info/">Info</a>
     <a href="../contact/">Contact</a>
   </nav>
 </header>
 
 <main id="top">
+  <div class="filt" role="group" aria-label="Filter work">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="advertising" aria-pressed="false">Advertising</button>
+    <button type="button" data-f="fashion" aria-pressed="false">Fashion</button>
+  </div>
   <div class="gallery" id="gallery"></div>
+  <section class="cta">
+    <span class="num">03 — Contact</span>
+    <h2>Have a brief? Let’s talk.</h2>
+    <a href="../contact/">Get in touch <i></i></a>
+  </section>
 
 </main>
 
 <footer class="mono"><span>© 2026 Mustafa Çetin</span></footer>
 
-<div class="lb" id="lb">
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
   <img alt="">
   <button class="prev" aria-label="Previous"></button>
   <button class="next" aria-label="Next"></button>
@@ -125,7 +164,7 @@
   // ─── İŞLER ─────────────────────────────────────────────
   // Her satır = aynı yükseklikte dizilen görseller. Oranlar (g/y) satır içi genişliği belirler.
   // "solo" tek görsellik satır; "narrow" daha dar, "r" sağa yaslı; "big" üstte geniş boşluk.
-  const W=(f,k,t,w,h)=>({f:`../images/${f}.webp`,k,t,r:w/h});
+  const W=(f,k,t,w,h)=>({f:`../images/${f}.webp`,b:`../images/${f}`,k,t,w,r:w/h});
   const ROWS=[
     // Sıra: araclar/galeri-duzen.html ile belirlendi (2026-12-07)
     {solo:1,i:[W("15-thy-tanihara-02","Turkish Airlines","reklam",2000,1142)]},
@@ -165,8 +204,9 @@
     const n=ALL.push(w), no=String(n).padStart(2,'0');
     if(row.solo) SOLO.add(n-1);
     const t=document.createElement('template');
-    t.innerHTML=`<figure class="item" data-n="${n-1}">
-       <img src="${w.f}" alt="${(w.k?w.k+' — ':'')+(w.t==='moda'?'fashion photography':'advertising photography')} by Mustafa Çetin" loading="lazy" decoding="async">
+    w.alt=(w.k?w.k+' — ':'')+(w.t==='moda'?'fashion photography':'advertising photography')+' by Mustafa Çetin';
+    t.innerHTML=`<figure class="item" data-n="${n-1}" tabindex="0" role="button" aria-label="Open: ${w.alt}">
+       <img src="${w.f}" srcset="${w.b}-640.webp 640w, ${w.b}-1280.webp 1280w, ${w.f} ${w.w}w" sizes="50vw" alt="${w.alt}" loading="lazy" decoding="async">
        ${w.k?`<span class="cap mono">${w.k}</span>`:''}<span class="no">${no}</span></figure>`;
     ITEMS.push(t.content.firstElementChild);
   }));
@@ -178,8 +218,8 @@
     const cs=getComputedStyle(g), cw=g.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
     g.replaceChildren();
     const draw=(idx,h,center)=>{const r=document.createElement('div');r.className='row'+(center?' last':'');
-      idx.forEach(i=>{const it=ITEMS[i];it.style.width=(ALL[i].r*h)+'px';it.style.height=h+'px';r.append(it)});g.append(r)};
-    if(innerWidth<=760){ ALL.forEach((w,i)=>draw([i],cw/w.r,false)); return }
+      idx.forEach(i=>{const it=ITEMS[i],tw=ALL[i].r*h;it.style.width=tw+'px';it.style.height=h+'px';it.querySelector('img').sizes=Math.ceil(tw)+'px';r.append(it)});g.append(r)};
+    if(innerWidth<=760){ VIEW.forEach(i=>draw([i],cw/ALL[i].r,false)); return }
 
     const H=Math.min(innerHeight*0.7,cw*0.46), MAX=4;
     const hOf=a=>(cw-gap*(a.length-1))/a.reduce((s,j)=>s+ALL[j].r,0);
@@ -187,7 +227,7 @@
     const isSolo=i=>SOLO.has(i)&&ALL[i].r>=1.7&&cw/ALL[i].r<=innerHeight*0.9;
     const rows=[],pend=[];let cur=[];
     const close=()=>{if(cur.length){rows.push(cur);cur=[]} pend.splice(0).forEach(i=>rows.push([i]))};
-    ALL.forEach((w,i)=>{
+    VIEW.forEach(i=>{
       if(isSolo(i)){ if(cur.length) pend.push(i); else rows.push([i]); return }
       const before=cur.length?hOf(cur):Infinity; cur.push(i); const after=hOf(cur);
       if(after<=H||cur.length>=MAX){
@@ -206,11 +246,22 @@
     }
     rows.forEach(r=>{const h=hOf(r); h>innerHeight*0.86?draw(r,H,true):draw(r,h,false)});
   }
-  layout();
+  // Filtre — Tümü'nde galeri-duzen sırası aynen; Moda/Reklam'da aynı sıra korunup satırlar yeniden dizilir
+  const TAG={fashion:'moda',advertising:'reklam'},FB=[...document.querySelectorAll('.filt button')];
+  let VIEW=ALL.map((w,i)=>i);
+  function setFilter(f,push){
+    if(!TAG[f])f='all';
+    VIEW=ALL.map((w,i)=>i).filter(i=>f==='all'||ALL[i].t===TAG[f]);
+    VIEW.forEach((i,p)=>ITEMS[i].querySelector('.no').textContent=String(p+1).padStart(2,'0'));
+    FB.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
+    if(push){const u=new URL(location);f==='all'?u.searchParams.delete('f'):u.searchParams.set('f',f);history.replaceState(null,'',u)}
+    layout();
+  }
+  FB.forEach(b=>b.onclick=()=>setFilter(b.dataset.f,true));
+  setFilter(new URLSearchParams(location.search).get('f'),false);
   let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(layout,120)});
 
   // Header: iş sayısı + kaydırma davranışı
-  document.getElementById('cnt').textContent=ALL.length;
   const hdr=document.getElementById('hdr');let lastY=0;
   addEventListener('scroll',()=>{const y=scrollY;
     hdr.classList.toggle('scrolled',y>10);
@@ -224,17 +275,23 @@
   }}),{rootMargin:'0px 0px -8% 0px'});
   document.querySelectorAll('.item').forEach(i=>io.observe(i));
 
-  // Lightbox
-  const lb=document.getElementById('lb'),li=lb.querySelector('img');let cur=0;
-  const open=n=>{cur=(n+ALL.length)%ALL.length;const w=ALL[cur];li.src=w.f;
+  // Lightbox — fare, klavye (Enter/Boşluk ile aç, oklar, Esc) ve odak yönetimi
+  const lb=document.getElementById('lb'),li=lb.querySelector('img'),lbx=lb.querySelector('.x');let cur=0,opener=null;
+  const open=n=>{cur=(n+VIEW.length)%VIEW.length;const w=ALL[VIEW[cur]];li.src=w.f;li.alt=w.alt;
     document.getElementById('lbcap').textContent=w.k||'';
-    document.getElementById('lbno').innerHTML=`<b>${String(cur+1).padStart(2,'0')}</b> / ${ALL.length}`;lb.classList.add('on')};
-  g.addEventListener('click',e=>{const it=e.target.closest('.item');if(it)open(+it.dataset.n)});
+    document.getElementById('lbno').innerHTML=`<b>${String(cur+1).padStart(2,'0')}</b> / ${VIEW.length}`;
+    if(!lb.classList.contains('on')){lb.classList.add('on');lbx.focus();requestAnimationFrame(()=>lbx.focus())}};
+  const close=()=>{lb.classList.remove('on');if(opener){opener.focus();opener=null}};
+  const fromTile=it=>{opener=it;open(VIEW.indexOf(+it.dataset.n))};
+  g.addEventListener('click',e=>{const it=e.target.closest('.item');if(it)fromTile(it)});
+  g.addEventListener('keydown',e=>{const it=e.target.closest('.item');if(it&&(e.key==='Enter'||e.key===' ')){e.preventDefault();fromTile(it)}});
   lb.querySelector('.prev').onclick=()=>open(cur-1);
   lb.querySelector('.next').onclick=()=>open(cur+1);
-  lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
+  lbx.onclick=close;
   addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;
-    if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+    if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1);
+    if(e.key==='Tab'){const b=[...lb.querySelectorAll('button')],i=b.indexOf(document.activeElement);e.preventDefault();
+      b[(i+(e.shiftKey?-1:1)+b.length)%b.length].focus()}});
 
 </script>
 </body>

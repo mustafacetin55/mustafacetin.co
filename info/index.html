@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Info | Mustafa Çetin, Fashion & Advertising Photographer</title>
-<meta name="description" content="About Mustafa Çetin, fashion and advertising photographer in İstanbul and Bodrum, Türkiye. Clients include Turkish Airlines, Bosch, Profilo, Nike, Vakko and Tommy Hilfiger.">
+<meta name="description" content="About Mustafa Çetin, fashion and advertising photographer in İstanbul, Türkiye. Clients include Turkish Airlines, Bosch, Profilo, Nike, Vakko and Tommy Hilfiger.">
 <!-- Paylaşım önizlemesi -->
 <link rel="canonical" href="https://mustafacetin.co/info/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mustafa Çetin">
 <meta property="og:title" content="Info | Mustafa Çetin, Fashion & Advertising Photographer">
-<meta property="og:description" content="About Mustafa Çetin, fashion and advertising photographer in İstanbul and Bodrum, Türkiye. Clients include Turkish Airlines, Bosch, Profilo, Nike, Vakko and Tommy Hilfiger.">
+<meta property="og:description" content="About Mustafa Çetin, fashion and advertising photographer in İstanbul, Türkiye. Clients include Turkish Airlines, Bosch, Profilo, Nike, Vakko and Tommy Hilfiger.">
 <meta property="og:url" content="https://mustafacetin.co/info/">
 <meta property="og:image" content="https://mustafacetin.co/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -47,13 +47,17 @@
   dl div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
   dt{font-size:14px;color:var(--mute);padding-top:2px}
   dd{font-size:16px;line-height:1.5}
+  /* Müşteri ve yayın listesi: taranabilir sütunlar */
+  dd ul{list-style:none;columns:3;column-gap:20px}
+  dd li{break-inside:avoid}
   .fade{opacity:0;transform:translateY(10px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
   .d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}
   @keyframes up{to{opacity:1;transform:none}}
-  @media (max-width:760px){ .grid{grid-template-columns:1fr;row-gap:48px} .intro,.text,dl{grid-column:1} figure{grid-column:1;margin:0 calc(var(--pad) * -1)} figcaption{padding:0 var(--pad)} dl div{grid-template-columns:1fr;gap:6px} }
+  @media (max-width:760px){ .grid{grid-template-columns:1fr;row-gap:48px} .intro,.text,dl{grid-column:1} figure{grid-column:1;margin:0 calc(var(--pad) * -1)} figcaption{padding:0 var(--pad)} dl div{grid-template-columns:1fr;gap:6px} dd ul{columns:2} }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header id="hdr">
   <a href="../" class="brand" aria-label="Mustafa Çetin, home"><b>Mustafa Çetin</b></a>
   <span class="role">Fashion &amp; Advertising</span>
@@ -63,14 +67,14 @@
     <a href="../contact/">Contact</a>
   </nav>
 </header>
-<main>
+<main id="main">
   <div class="grid">
     <div class="intro fade d1">
-      <p class="lead">Fashion and advertising photographer, based in Bodrum and working in İstanbul.</p>
+      <h1 class="lead">Fashion and advertising photographer, based in Bodrum and working in İstanbul.</h1>
     </div>
     <figure>
-      <div class="ph"><img src="../images/bio/olive-grove.webp" alt="Mustafa Çetin walking through an olive grove in Dereköy, Bodrum, with his dogs Mar and Momo" width="1500" height="1125"></div>
-      <figcaption class="fade d3">With Mar and Momo.</figcaption>
+      <div class="ph"><img src="../images/bio/olive-grove.webp" alt="Mustafa Çetin walking through an olive grove in Dereköy, Bodrum, with his dog Mar" width="1500" height="1125"></div>
+      <figcaption class="fade d3">With Mar, Dereköy 2026.</figcaption>
     </figure>
     <div class="text fade d2">
       <p class="bio">Mustafa Çetin started photography in 2009. After more than three years of assisting, he began shooting under his own name in 2013, creating campaigns, key visuals and editorials for brands, agencies and publications. He works across Türkiye and abroad.</p>
@@ -78,8 +82,8 @@
       <p class="bio">He thinks seriousness and play belong in the same room. Beauty is more interesting when it doesn't take itself too seriously, and a joke lands better when it is made with care. Too much harmony puts people to sleep. A little absurdity wakes them up, and then they actually look.</p>
     </div>
     <dl class="fade d2">
-      <div><dt>Clients</dt><dd>Turkish Airlines, Turkish Cargo, Nike, Tommy Hilfiger, Vakko, Bosch, Siemens, Profilo, Beko, Vodafone, Mikro Yazılım, Petrol Ofisi, Rexona, Elidor, Molped, Molfix, Papia, Evony, Bebem Natural, Finish, Nescafé, Eti, Bingo, Network, DeFacto, Trendyol, Garanti BBVA, Odeabank, Finansbank, Türkiye Finans, Hayat Finans, İş Bankası, Anadolu Sigorta, Kızılay, Anadolu Efes, Beşiktaş JK, Başakşehir FK</dd></div>
-      <div><dt>Publications</dt><dd>Vogue, Harper's Bazaar, L'Officiel, L'Officiel Hommes, Grazia, All Magazine, All Men, XOXO, Some Men, Perspective</dd></div>
+      <div><dt>Clients</dt><dd><ul><li>Turkish Airlines</li><li>Turkish Cargo</li><li>Nike</li><li>Tommy Hilfiger</li><li>Vakko</li><li>Bosch</li><li>Siemens</li><li>Profilo</li><li>Beko</li><li>Vodafone</li><li>Mikro Yazılım</li><li>Petrol Ofisi</li><li>Rexona</li><li>Elidor</li><li>Molped</li><li>Molfix</li><li>Papia</li><li>Evony</li><li>Bebem Natural</li><li>Finish</li><li>Nescafé</li><li>Eti</li><li>Bingo</li><li>Network</li><li>DeFacto</li><li>Trendyol</li><li>Garanti BBVA</li><li>Odeabank</li><li>Finansbank</li><li>Türkiye Finans</li><li>Hayat Finans</li><li>İş Bankası</li><li>Anadolu Sigorta</li><li>Kızılay</li><li>Anadolu Efes</li><li>Beşiktaş JK</li><li>Başakşehir FK</li></ul></dd></div>
+      <div><dt>Publications</dt><dd><ul><li>Vogue</li><li>Harper's Bazaar</li><li>L'Officiel</li><li>L'Officiel Hommes</li><li>Grazia</li><li>All Magazine</li><li>All Men</li><li>XOXO</li><li>Some Men</li><li>Perspective</li></ul></dd></div>
     </dl>
   </div>
 </main>
