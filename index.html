@@ -112,6 +112,13 @@
   }
 </style>
 <!-- Ziyaretçi sayacı: Umami Cloud, çerezsiz (T11, açıldı 2026-12-21). Sadece mustafacetin.co'daki ziyaretleri sayar. -->
+<script>
+  // Sahibin kendi ziyaretleri sayılmasın: mustafacetin.co/#sayma bir kez açılınca o tarayıcı sayılmaz; #say geri açar.
+  (()=>{const sw=late=>{try{const h=location.hash;if(h!=='#sayma'&&h!=='#say')return;
+    h==='#sayma'?localStorage.setItem('umami.disabled','1'):localStorage.removeItem('umami.disabled');history.replaceState(null,'',location.pathname);
+    const m=()=>alert(h==='#sayma'?'Bu tarayıcıdaki ziyaretler artık sayılmayacak.':'Bu tarayıcıdaki ziyaretler yeniden sayılacak.');late?m():addEventListener('load',m)}catch(e){}};
+    sw(false);addEventListener('hashchange',()=>sw(true))})();
+</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="e8c629e7-3529-423c-bd42-87c183c4a4f0" data-domains="mustafacetin.co"></script>
 <script>
   // İletişim tıklamaları (e-posta, telefon, WhatsApp, Instagram). Sayaç yoksa hiçbir şey yapmaz.
