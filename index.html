@@ -111,6 +111,14 @@
     .hero{flex:none;height:70vh}
   }
 </style>
+<!-- Ziyaretçi sayacı: Umami Cloud, çerezsiz (T11, açıldı 2026-12-21). Sadece mustafacetin.co'daki ziyaretleri sayar. -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e8c629e7-3529-423c-bd42-87c183c4a4f0" data-domains="mustafacetin.co"></script>
+<script>
+  // İletişim tıklamaları (e-posta, telefon, WhatsApp, Instagram). Sayaç yoksa hiçbir şey yapmaz.
+  document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.umami)return;
+    const h=a.getAttribute('href'),t=/^mailto:/.test(h)?'email':/^tel:/.test(h)?'phone':/wa\.me|whatsapp/.test(h)?'whatsapp':/instagram\.com/.test(h)?'instagram':'';
+    if(t)umami.track('contact_click',{type:t})});
+</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
