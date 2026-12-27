@@ -43,3 +43,5 @@ footer{flex-wrap:wrap;row-gap:10px} footer>span{white-space:nowrap}
 footer a{color:var(--mute);transition:color .25s}
 footer a:hover{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+/* TR/EN linki eklenince dar telefonlarda menü isme değmesin */
+@media (max-width:420px){nav{gap:12px} nav a{letter-spacing:.08em}}
