@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mustafa Çetin | Reklam ve Moda Fotoğrafçısı, İstanbul</title>
+<meta name="description" content="Mustafa Çetin, İstanbul’da ve Bodrum’da çalışan moda ve reklam fotoğrafçısı. Turkish Airlines, Vakko, Nike, Bosch ve Vogue için kampanya, key visual ve editoryal çekimleri.">
+<!-- Paylaşım önizlemesi -->
+<link rel="canonical" href="https://mustafacetin.co/tr/">
+<link rel="alternate" hreflang="en" href="https://mustafacetin.co/">
+<link rel="alternate" hreflang="tr" href="https://mustafacetin.co/tr/">
+<link rel="alternate" hreflang="x-default" href="https://mustafacetin.co/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mustafa Çetin">
+<meta property="og:title" content="Mustafa Çetin | Reklam ve Moda Fotoğrafçısı, İstanbul">
+<meta property="og:description" content="Mustafa Çetin, İstanbul’da ve Bodrum’da çalışan moda ve reklam fotoğrafçısı. Turkish Airlines, Vakko, Nike, Bosch ve Vogue için kampanya, key visual ve editoryal çekimleri.">
+<meta property="og:url" content="https://mustafacetin.co/tr/">
+<meta property="og:image" content="https://mustafacetin.co/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mustafa Çetin — Reklam ve Moda Fotoğrafçısı">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mustafacetin.co/og.jpg">
+<meta name="author" content="Mustafa Çetin">
+<meta property="og:locale" content="tr_TR">
+<!-- /Paylaşım -->
+<link rel="preload" href="../assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+  :root{
+    /* Slayt çerçevesi en geniş dikey karenin oranında (1867×2400); dar kareler kenarlarda zemin renginde ince şeritle, kırpılmadan durur */
+    --ar:0.778;
+    --ink:#141414; --paper:#F3F1EC; --rule:#D6D2CA; --mute-2:#9C988F; --mute:#6B6862; --accent:#C2381A;
+    --sans:"Inter Tight",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+    --pad:clamp(16px,3.2vw,48px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+
+  /* Sağ sütun: fotoğraf oranı 0.681; sütun 0.76 oranında → orta genişlik, sadece alttan ~%10 kırpılır, yüz tamamen görünür */
+  .cover{display:grid;grid-template-columns:1fr min(calc(100vh * var(--ar)), 62vw);grid-template-columns:1fr min(calc(100dvh * var(--ar)), 62vw);height:100vh;height:100dvh}
+
+  /* Left: name and a few words */
+  .side{display:flex;flex-direction:column;justify-content:space-between;padding:22px var(--pad) var(--pad)}
+  .top{display:flex;justify-content:flex-end;color:var(--mute)}
+  .top{font-size:12px;letter-spacing:.2em}
+  .top nav{display:flex;gap:26px}
+  .top nav a{position:relative;padding-bottom:3px}
+  .top nav a::after{content:"";position:absolute;left:0;right:.2em;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .top nav a:hover{color:var(--ink)}
+  .top nav a:hover::after{transform:scaleX(1)}
+  .top .loc i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:10px;transform:translateY(-1px)}
+  h1{font-weight:500;font-size:clamp(56px,9.2vw,168px);line-height:.88;letter-spacing:-.045em}
+  .sub{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-top:28px;padding-top:16px;border-top:1px solid var(--ink)}
+  .sub span{color:var(--mute)}
+  .enter{white-space:nowrap;display:inline-flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+  .enter i{display:inline-block;width:42px;height:1px;background:currentColor;transition:width .4s cubic-bezier(.2,.7,.2,1)}
+  .enter:hover i{width:72px}
+  /* Erişilebilirlik: klavye odağı, içeriğe atla, telefonda geniş dokunma alanı, hareketi azalt */
+  :focus-visible{outline:1px solid var(--accent);outline-offset:3px}
+  .skip{position:absolute;left:var(--pad);top:-80px;z-index:100;background:var(--ink);color:var(--paper);padding:12px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+  .skip:focus{top:12px}
+  .top nav a::before{content:"";position:absolute;inset:-15px -9px}
+  
+  
+  
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+  
+
+  /* Right: cover image — links to the work page */
+  .hero{position:relative;overflow:hidden;background:var(--paper);display:block}
+  /* Slayt: kareler üst üste, sadece yumuşak geçişle (fade) değişir — yakınlaşma yok */
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:100% 50%;
+    opacity:0;transition:opacity 1.4s ease}
+  .hero img.on{opacity:1}
+  .hero .tag,.hero .tag2{z-index:2;mix-blend-mode:difference}
+  .hero .tag,.hero .tag2{position:absolute;bottom:16px;color:rgba(255,255,255,.9)}
+  .hero .tag{left:18px}.hero .tag2{right:18px}
+  .hero .tag2{display:none}   /* slayt sayacı (01 / 07) gizli */
+  /* Görselin tamamı Work'e link; durdur/oynat düğmesi linkin üstünde, sağ altta */
+  .hero-link{position:absolute;inset:0;z-index:1}
+  .pp{position:absolute;right:18px;bottom:16px;z-index:3;background:none;border:0;cursor:pointer;padding:4px;display:flex;line-height:0;
+    font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#fff;mix-blend-mode:difference}
+  .pp::before{content:"";position:absolute;inset:-12px -14px}
+
+  .fade{opacity:0;transform:translateY(10px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .d1{animation-delay:.25s}.d2{animation-delay:.45s}
+  @keyframes up{to{opacity:1;transform:none}}
+
+  /* Mobil: menü + fotoğraf + isim + "View work" ilk ekrana sığar (her telefon boyunda).
+     svh = tarayıcı çubukları açıkken görünen yükseklik; fotoğraf kalan alanı doldurur. */
+  @media (max-width:760px){
+    body{overflow:hidden}
+    .cover{display:flex;flex-direction:column;height:100vh;height:100svh}
+    .side{display:contents}
+    /* Menü fotoğrafın hemen üstünde, kendi ince satırında */
+    .top{order:0;padding:calc(10px + env(safe-area-inset-top)) var(--pad) 8px}
+    .hero{order:1;flex:1 1 auto;min-height:0}
+    .hero img{object-fit:contain;object-position:100% 100%}  /* kırpma yok; sağa ve isme yaslı */
+    .bottom{order:2;padding:clamp(10px,1.6svh,18px) var(--pad) max(18px,env(safe-area-inset-bottom))}  /* alttaki boşluk fotoğrafa verildi */
+    h1{font-size:clamp(40px,min(13vw,7.2svh),64px)}   /* isim iki satır (masaüstündeki gibi) */
+    .sub{margin-top:clamp(10px,1.6svh,18px);padding-top:clamp(10px,1.4svh,14px)}
+    .sub .mono{font-size:11px}  /* telefonda tanım iki satırda kalsın */
+  }
+  /* Çok kısa ekranlarda (yatay telefon vb.) normal kaydırmaya dön */
+  @media (max-width:760px) and (max-height:520px){
+    body{overflow:auto}
+    .cover{height:auto}
+    .hero{flex:none;height:70vh}
+  }
+</style>
+<!-- Ziyaretçi sayacı: Umami Cloud, çerezsiz (T11, açıldı 2026-12-21). Sadece mustafacetin.co'daki ziyaretleri sayar. -->
+<script>
+  // Sahibin kendi ziyaretleri sayılmasın: mustafacetin.co/#sayma bir kez açılınca o tarayıcı sayılmaz; #say geri açar.
+  (()=>{const sw=late=>{try{const h=location.hash;if(h!=='#sayma'&&h!=='#say')return;
+    h==='#sayma'?localStorage.setItem('umami.disabled','1'):localStorage.removeItem('umami.disabled');history.replaceState(null,'',location.pathname);
+    const m=()=>alert(h==='#sayma'?'Bu tarayıcıdaki ziyaretler artık sayılmayacak.':'Bu tarayıcıdaki ziyaretler yeniden sayılacak.');late?m():addEventListener('load',m)}catch(e){}};
+    sw(false);addEventListener('hashchange',()=>sw(true))})();
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e8c629e7-3529-423c-bd42-87c183c4a4f0" data-domains="mustafacetin.co"></script>
+<script>
+  // İletişim tıklamaları (e-posta, telefon, WhatsApp, Instagram). Sayaç yoksa hiçbir şey yapmaz.
+  document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.umami)return;
+    const h=a.getAttribute('href'),t=/^mailto:/.test(h)?'email':/^tel:/.test(h)?'phone':/wa\.me|whatsapp/.test(h)?'whatsapp':/instagram\.com/.test(h)?'instagram':'';
+    if(t)umami.track('contact_click',{type:t})});
+</script>
+</head>
+<body>
+  <a class="skip" href="#main">İçeriğe geç</a>
+  <main class="cover" id="main">
+    <div class="side">
+      <div class="top mono fade">
+        <nav>
+          <a href="works/">İşler</a>
+          <a href="info/">Hakkında</a>
+          <a href="contact/">İletişim</a>
+          <a href="../" lang="en" hreflang="en" aria-label="English">EN</a>
+        </nav>
+      </div>
+      <div class="bottom">
+        <h1 class="fade d1">Mustafa <br>Çetin</h1>
+        <div class="sub fade d2">
+          <span class="mono">Moda ve Reklam<br>Fotoğrafçısı</span>
+          <a class="enter" href="works/">İşleri gör <i></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero">
+      <a class="hero-link" href="works/" aria-label="İşleri gör"></a>
+      <span class="tag2 mono" id="scount"></span>
+      <button class="pp" type="button" id="pp" aria-label="Slaytı durdur"></button>
+    </div>
+  </main>
+<script>
+  // Açılış slaytı — Masaüstü/slight klasöründeki kareler (sırasıyla)
+  const SLIDES=[
+    ["../images/slide/06.webp","Joline"],
+    ["../images/slide/07.webp","All Magazine"],   // astronot
+    ["../images/slide/03.webp","All Magazine"],
+    ["../images/slide/11.webp","All Magazine"],  // haki, sokak
+    ["../images/slide/08.webp","XOXO"],          // market çantası
+    ["../images/slide/02.webp","","yatay"],      // çöl — yatay, mobilde gösterilmez
+    ["../images/slide/09.webp","Alina"],
+  ];
+  const DUR=4500, hero=document.querySelector('.hero'),
+        cnt=document.getElementById('scount');
+    // Mobilde yatay kareler atlanır (kırpmadan telefona çok küçük sığıyorlar)
+    if(matchMedia('(max-width:760px)').matches) for(let i=SLIDES.length-1;i>=0;i--) if(SLIDES[i][2]==='yatay') SLIDES.splice(i,1);
+    // Hız: sadece ilk kare hemen iner; her kare gösterilirken bir sonraki yüklenir
+    const imgs=SLIDES.map(([src,k],i)=>{const im=new Image();im.dataset.src=src;im.alt=(k||'Mustafa Çetin')+' — fotoğraf: Mustafa Çetin';
+    im.decoding='async';if(i===0){im.fetchPriority='high';im.src=src}hero.insertBefore(im,cnt);return im});
+  const load=i=>{const im=imgs[i];if(!im.getAttribute('src'))im.src=im.dataset.src};
+  // "Hareketi azalt" açıksa slayt kendiliğinden ilerlemez, ilk kare kalır
+  const STILL=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cur=-1,timer,paused=STILL;
+  const pp=document.getElementById('pp');
+  const PI={pause:'<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="3" y="2" width="3.2" height="12" fill="currentColor"/><rect x="9.8" y="2" width="3.2" height="12" fill="currentColor"/></svg>',play:'<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg>'};
+  const setPP=()=>{pp.innerHTML=paused?PI.play:PI.pause;pp.setAttribute('aria-label',paused?'Slaytı oynat':'Slaytı durdur')};
+  setPP();
+  pp.onclick=()=>{paused=!paused;setPP();clearTimeout(timer);if(!paused){load((cur+1)%SLIDES.length);timer=setTimeout(()=>show(cur+1),DUR)}};
+  function show(n){
+    cur=(n+SLIDES.length)%SLIDES.length; load(cur);
+    imgs.forEach((im,i)=>im.classList.toggle('on',i===cur));
+    cnt.textContent=String(cur+1).padStart(2,'0')+' / '+String(SLIDES.length).padStart(2,'0');
+    if(paused) return;
+    load((cur+1)%SLIDES.length);
+    clearTimeout(timer); timer=setTimeout(()=>show(cur+1),DUR);
+  }
+  imgs[0].complete?show(0):imgs[0].onload=()=>show(0);
+</script>
+</body>
+</html>
