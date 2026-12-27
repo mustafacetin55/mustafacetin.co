@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mustafacetin.co/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://mustafacetin.co/works/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://mustafacetin.co/info/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://mustafacetin.co/contact/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://mustafacetin.co/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mustafacetin.co/works/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mustafacetin.co/info/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mustafacetin.co/contact/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mustafacetin.co/tr/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mustafacetin.co/tr/works/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mustafacetin.co/tr/info/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mustafacetin.co/tr/contact/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
